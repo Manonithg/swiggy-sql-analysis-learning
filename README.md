@@ -377,5 +377,5 @@ ORDER BY Year, Month;
 - Execute KPI and analysis queries.
 
 ### Author
-Ranjan Shekar Siya
-(Fresher Data Analyst Portfolio Project)
+Gudepu Manonith
+
